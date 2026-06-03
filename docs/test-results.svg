@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Completed pytest results</title>
+  <desc id="desc">A terminal-style screenshot showing seven passing tests.</desc>
+  <rect width="900" height="260" fill="#202124"/>
+  <rect x="24" y="24" width="852" height="212" rx="8" fill="#111827"/>
+  <circle cx="48" cy="48" r="7" fill="#ef4444"/>
+  <circle cx="70" cy="48" r="7" fill="#f59e0b"/>
+  <circle cx="92" cy="48" r="7" fill="#22c55e"/>
+  <text x="42" y="94" fill="#e5e7eb" font-family="Consolas, Menlo, monospace" font-size="24">PS&gt; pipenv run pytest -q</text>
+  <text x="42" y="136" fill="#a7f3d0" font-family="Consolas, Menlo, monospace" font-size="24">.......                                                                  [100%]</text>
+  <text x="42" y="178" fill="#a7f3d0" font-family="Consolas, Menlo, monospace" font-size="24">7 passed in 0.05s</text>
+</svg>
